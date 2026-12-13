@@ -1,0 +1,6 @@
+@AIUMAP.Api_HostAddress = http://localhost:5088
+
+GET {{AIUMAP.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AIUMAP.Api/AIUMAP.Api.csproj" />
+  <Project Path="AIUMAP.Application/AIUMAP.Application.csproj" />
+  <Project Path="AIUMAP.Domain/AIUMAP.Domain.csproj" />
+  <Project Path="AIUMAP.Infrastructure/AIUMAP.Infrastructure.csproj" />
+  <Project Path="AIUMAP.Tests/AIUMAP.Tests.csproj" />
+</Solution>
